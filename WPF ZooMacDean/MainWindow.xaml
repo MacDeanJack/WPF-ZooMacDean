@@ -1,0 +1,30 @@
+﻿<Window x:Class="WPF_ZooMacDean.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_ZooMacDean"
+        mc:Ignorable="d"
+        Title="Zoo Manager" Height="450" Width="580">
+    <Grid>
+        <ListBox x:Name="zoolistbox" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="38,103,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" SelectionChanged="zoolistbox1_SelectionChanged" Height="151" Width="145"/>
+
+
+
+        <Label Content="Associated Animals Rek" HorizontalAlignment="Left" Margin="236,52,0,0" VerticalAlignment="Top" Width="152"/>
+        <ListBox x:Name="animalsListBox" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="243,103,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Width="145" Height="151" SelectionChanged="animalsListBox_SelectionChanged"/>
+        <Label Content="Zoo List" HorizontalAlignment="Left" Margin="38,52,0,0" VerticalAlignment="Top" Width="145"/>
+        <ListBox x:Name="animal_list" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="446,103,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" SelectionChanged="all_adnimals_Lbox_SelectionChanged" Height="200" Width="114" />
+        <Button Content="Delete Zoo" HorizontalAlignment="Left" Margin="38,267,0,0" VerticalAlignment="Top" Click="deleteZoo_click" Width="145"/>
+        <Button Content="Remove Animal" HorizontalAlignment="Left" Margin="243,272,0,0" VerticalAlignment="Top" Click="delete_Animal_From_Zoo_click" Width="145"/>
+        <Button Content="Update Zoo" HorizontalAlignment="Left" Margin="38,382,0,0" VerticalAlignment="Top" Click="UpdateThe_Zoo_Click" Width="145"/>
+        <Button Content="Update Animal" HorizontalAlignment="Left" Margin="243,382,0,0" VerticalAlignment="Top" Click="Update_Animal_Click" Width="145"/>
+        <Button Content="Delete Animal" HorizontalAlignment="Left" Margin="446,382,0,0" VerticalAlignment="Top" Click="Button_Click" Width="114"/>
+        <Button Content="Add Zoo" HorizontalAlignment="Left" Margin="38,342,0,0" VerticalAlignment="Top" Click="Add_Zoo_derr" Width="145"/>
+        <Button Content="Add Animal Zoo" HorizontalAlignment="Left" Margin="243,347,0,0" VerticalAlignment="Top" Click="Add_Animal_derr" Width="145"/>
+        <Button Content="Add Animal to Zoo" HorizontalAlignment="Left" Margin="446,55,0,0" VerticalAlignment="Top" Click="Add_ani_to_zo_click" Width="114"/>
+        <TextBox Name="MyTBox" HorizontalAlignment="Left" Margin="38,303,0,0" TextWrapping="Wrap" Text="Please Insert Me" VerticalAlignment="Top" Width="350"/>
+
+
+    </Grid>
+</Window>
